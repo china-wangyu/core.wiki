@@ -1,4 +1,4 @@
-## 应用入口文件 index.php
+### 应用入口文件 
 
         
         define('APP',    'app');    # 应用名称
